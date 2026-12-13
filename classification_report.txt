@@ -1,0 +1,20 @@
+CNN IMAGE CLASSIFICATION - CIFAR-10
+Test loss: 0.8160
+Test accuracy: 71.62%
+
+              precision    recall  f1-score   support
+
+    airplane     0.7297    0.7990    0.7628      1000
+  automobile     0.8194    0.8940    0.8551      1000
+        bird     0.6992    0.5020    0.5844      1000
+         cat     0.5972    0.3810    0.4652      1000
+        deer     0.6902    0.6170    0.6515      1000
+         dog     0.6985    0.5630    0.6235      1000
+        frog     0.5768    0.9090    0.7057      1000
+       horse     0.7432    0.8420    0.7895      1000
+        ship     0.8922    0.7860    0.8357      1000
+       truck     0.7440    0.8690    0.8017      1000
+
+    accuracy                         0.7162     10000
+   macro avg     0.7190    0.7162    0.7075     10000
+weighted avg     0.7190    0.7162    0.7075     10000
